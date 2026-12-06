@@ -500,6 +500,8 @@ enum StandbyBackgroundStyle: String, CaseIterable, Identifiable {
     case deepForest
     case ocean
     case graphite
+    case acidLime
+    case electricFuchsia
 
     var id: String { rawValue }
 
@@ -522,6 +524,8 @@ enum StandbyBackgroundStyle: String, CaseIterable, Identifiable {
         case .deepForest: "深林"
         case .ocean: "海洋"
         case .graphite: "石墨"
+        case .acidLime: "酸柠"
+        case .electricFuchsia: "电莓"
         }
     }
 
@@ -533,13 +537,13 @@ enum StandbyBackgroundStyle: String, CaseIterable, Identifiable {
         case .dawn: Color(red: 1.00, green: 0.92, blue: 0.76)
         case .deepForest: Color(red: 0.86, green: 0.97, blue: 0.87)
         case .ocean: Color(red: 0.84, green: 0.95, blue: 1.00)
-        case .graphite: .white
+        case .graphite, .acidLime, .electricFuchsia: .white
         }
     }
 
     var secondary: Color {
         switch self {
-        case .graphite: Color.white.opacity(0.72)
+        case .graphite, .acidLime, .electricFuchsia: Color.white.opacity(0.72)
         case .seaMist: Color(red: 0.66, green: 0.88, blue: 0.86)
         case .spring: Color(red: 0.67, green: 0.88, blue: 0.67)
         case .clearSky: Color(red: 0.66, green: 0.84, blue: 0.94)
@@ -599,6 +603,20 @@ enum StandbyBackgroundStyle: String, CaseIterable, Identifiable {
                 Color(red: 0.18, green: 0.21, blue: 0.28),
                 Color(red: 0.35, green: 0.39, blue: 0.43),
                 Color(red: 0.12, green: 0.25, blue: 0.28)
+            ]
+        case .acidLime:
+            [
+                Color(red: 0.10, green: 0.07, blue: 0.17),
+                Color(red: 0.34, green: 0.18, blue: 0.61),
+                Color(red: 0.57, green: 0.72, blue: 0.09),
+                Color(red: 0.16, green: 0.34, blue: 0.14)
+            ]
+        case .electricFuchsia:
+            [
+                Color(red: 0.09, green: 0.06, blue: 0.18),
+                Color(red: 0.65, green: 0.08, blue: 0.44),
+                Color(red: 0.10, green: 0.64, blue: 0.61),
+                Color(red: 0.12, green: 0.21, blue: 0.47)
             ]
         }
     }
