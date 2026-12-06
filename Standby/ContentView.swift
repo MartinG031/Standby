@@ -502,6 +502,12 @@ enum StandbyBackgroundStyle: String, CaseIterable, Identifiable {
     case graphite
     case acidLime
     case electricFuchsia
+    case laserRed
+    case chromeOrange
+    case ultraviolet
+    case neonPeach
+    case magma
+    case ionBlue
 
     var id: String { rawValue }
 
@@ -526,6 +532,12 @@ enum StandbyBackgroundStyle: String, CaseIterable, Identifiable {
         case .graphite: "石墨"
         case .acidLime: "酸柠"
         case .electricFuchsia: "电莓"
+        case .laserRed: "激光红"
+        case .chromeOrange: "铬橙"
+        case .ultraviolet: "紫外"
+        case .neonPeach: "荧桃"
+        case .magma: "熔岩"
+        case .ionBlue: "离子蓝"
         }
     }
 
@@ -537,13 +549,15 @@ enum StandbyBackgroundStyle: String, CaseIterable, Identifiable {
         case .dawn: Color(red: 1.00, green: 0.92, blue: 0.76)
         case .deepForest: Color(red: 0.86, green: 0.97, blue: 0.87)
         case .ocean: Color(red: 0.84, green: 0.95, blue: 1.00)
-        case .graphite, .acidLime, .electricFuchsia: .white
+        case .graphite, .acidLime, .electricFuchsia, .laserRed,
+             .chromeOrange, .ultraviolet, .neonPeach, .magma, .ionBlue: .white
         }
     }
 
     var secondary: Color {
         switch self {
-        case .graphite, .acidLime, .electricFuchsia: Color.white.opacity(0.72)
+        case .graphite, .acidLime, .electricFuchsia, .laserRed,
+             .chromeOrange, .ultraviolet, .neonPeach, .magma, .ionBlue: Color.white.opacity(0.72)
         case .seaMist: Color(red: 0.66, green: 0.88, blue: 0.86)
         case .spring: Color(red: 0.67, green: 0.88, blue: 0.67)
         case .clearSky: Color(red: 0.66, green: 0.84, blue: 0.94)
@@ -617,6 +631,48 @@ enum StandbyBackgroundStyle: String, CaseIterable, Identifiable {
                 Color(red: 0.65, green: 0.08, blue: 0.44),
                 Color(red: 0.10, green: 0.64, blue: 0.61),
                 Color(red: 0.12, green: 0.21, blue: 0.47)
+            ]
+        case .laserRed:
+            [
+                Color(red: 0.13, green: 0.03, blue: 0.11),
+                Color(red: 0.16, green: 0.20, blue: 0.95),
+                Color(red: 0.94, green: 0.06, blue: 0.19),
+                Color(red: 0.35, green: 0.05, blue: 0.28)
+            ]
+        case .chromeOrange:
+            [
+                Color(red: 0.04, green: 0.14, blue: 0.17),
+                Color(red: 0.04, green: 0.58, blue: 0.71),
+                Color(red: 0.97, green: 0.35, blue: 0.02),
+                Color(red: 0.42, green: 0.14, blue: 0.07)
+            ]
+        case .ultraviolet:
+            [
+                Color(red: 0.09, green: 0.02, blue: 0.24),
+                Color(red: 0.69, green: 0.13, blue: 0.90),
+                Color(red: 0.85, green: 0.68, blue: 0.05),
+                Color(red: 0.27, green: 0.10, blue: 0.72)
+            ]
+        case .neonPeach:
+            [
+                Color(red: 0.04, green: 0.19, blue: 0.14),
+                Color(red: 0.11, green: 0.57, blue: 0.27),
+                Color(red: 0.93, green: 0.18, blue: 0.48),
+                Color(red: 0.54, green: 0.12, blue: 0.34)
+            ]
+        case .magma:
+            [
+                Color(red: 0.20, green: 0.04, blue: 0.13),
+                Color(red: 0.83, green: 0.08, blue: 0.17),
+                Color(red: 0.95, green: 0.53, blue: 0.04),
+                Color(red: 0.52, green: 0.11, blue: 0.10)
+            ]
+        case .ionBlue:
+            [
+                Color(red: 0.04, green: 0.09, blue: 0.24),
+                Color(red: 0.20, green: 0.33, blue: 0.97),
+                Color(red: 0.09, green: 0.72, blue: 0.86),
+                Color(red: 0.31, green: 0.19, blue: 0.62)
             ]
         }
     }
